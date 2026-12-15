@@ -2,6 +2,12 @@
 
 This repository publishes Codex Plugin packages from nxus.SYSTEMS. The current public plugin is **nxusKit Celerat** `v0.9.4-20260522`.
 
+The plugin combines integration skills with a local, read-only MCP discovery
+server. Plugin and SDK versions are independent: this historical plugin release
+does not establish SDK v2.0.0 qualification. Before following bundled setup or
+licensing recipes, read the [current setup guidance](README.md#sdk-compatibility-and-current-setup-guidance),
+including the correction to the legacy Go module command.
+
 ## Requirements
 
 - Codex app or Codex CLI with plugin support.
