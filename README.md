@@ -14,6 +14,26 @@ This repository publishes public Codex Plugin packages from [nxus.SYSTEMS](https
 
 **Current public release:** `v0.9.4-20260522`
 
+## SDK compatibility and current setup guidance
+
+Plugin and SDK versions are independent. The published plugin contains historical
+recipes and does not establish SDK v2.0.0 qualification. Confirm APIs, provider
+behavior, platform support, and entitlement requirements against the documentation
+for the exact SDK release you use. These documentation corrections do not update
+the pinned plugin bundle or certify a new host or SDK version.
+
+For Go, do not use the legacy `go get github.com/nxus-SYSTEMS/nxuskit-go@latest`
+instruction in the bundled reference. Follow the [SDK installation guide](https://docs.nxus.systems/nxuskit/getting-started/installation/)
+for a versioned platform bundle. Use its bundled Go wrapper and documented local
+module replacement, and configure `NXUSKIT_SDK_DIR` for the same bundle's native
+library. Read the bundled `go.mod` for the module path; do not substitute an
+unverified standalone module or mix wrapper and native-library versions.
+
+Historical ZEN and trial wording in the bundle is not a current entitlement
+contract. Consult the exact SDK release's licensing documentation before using
+ZEN, solvers, or runtime plugins. Verify capability availability and the applicable
+license; do not assume a trial is offered or available.
+
 nxusKit is a multi-language SDK for LLM providers, CLIPS rule engines, Z3 constraint solvers, Bayesian networks, ZEN decision tables, and JSON-first CLI automation. Celerat packages the product knowledge Codex needs to pick the right nxusKit pattern, explain Community vs. Pro boundaries before implementation, discover canonical examples through a bundled local MCP server, and verify changes using the target project's own build or smoke commands.
 
 ## Available Plugins
